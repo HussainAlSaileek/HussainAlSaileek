@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 ## Learning
-- 🌱 I'm currently learning Java & advanced C to help me with working in the Semiconductors, RFIC, Embedded Systems & IoT fields.
+- 🌱 I'm currently learning various programming languages to help me with working in the Semiconductor & IC design, Embedded Systems & IoT fields.
 
 ## Reach Me
 - You can reach me on LinkedIn by searching "Hussain AlSaileek حسين الصعيليك" or this link down below, i would be happy to connect!
